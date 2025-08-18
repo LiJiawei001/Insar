@@ -1,6 +1,7 @@
 #!/bin/bash
 # 保存为 robust_unzip.sh
-# 专门处理包含空格和特殊字符的文件名
+# 专门处理包含空格和特殊字符的文件名,
+# 运行方式：                     ./robust_unzip.sh ZIP目录  并行数
 
 datadir="$1"
 ncores="$2"
